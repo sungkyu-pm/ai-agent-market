@@ -1,8 +1,8 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>월간 리포트 2026-12 · 공공 AI 시장 리서치</title><link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
-<meta http-equiv="Cache-Control" content="no-cache"><link rel="stylesheet" href="../assets/site.css?v=20261228"></head><body>
-<header class="hdr"><nav aria-label="주 메뉴"><b>공공 AI 시장 리서치</b><a href="../index.html?v=12280801">개요</a><a href="../market.html?v=12280801">시장 동향</a><a href="../opportunities.html?v=12280801">사업 기회</a><a href="../competition.html?v=12280801">수주·경쟁</a><a href="../reports/index.html?v=12280801" class="on" aria-current="page">리포트</a><form class="hs" role="search" action="../search.html"><input type="hidden" name="v" value="12280801"><label for="hq" class="sr">사이트 검색</label><input id="hq" name="q" type="search" placeholder="검색" aria-label="사이트 검색"></form><span class="upd">갱신 12.28</span></nav></header>
+<meta http-equiv="Cache-Control" content="no-cache"><link rel="stylesheet" href="../assets/site.css?v=2026122812281811"></head><body>
+<header class="hdr"><nav aria-label="주 메뉴"><b>공공 AI 시장 리서치</b><a href="../index.html?v=12281811">개요</a><a href="../market.html?v=12281811">시장 동향</a><a href="../opportunities.html?v=12281811">사업 기회</a><a href="../competition.html?v=12281811">수주·경쟁</a><a href="../reports/index.html?v=12281811" class="on" aria-current="page">리포트</a><form class="hs" role="search" action="../search.html"><input type="hidden" name="v" value="12281811"><label for="hq" class="sr">사이트 검색</label><input id="hq" name="q" type="search" placeholder="검색" aria-label="사이트 검색"></form><span class="upd">갱신 12.28</span></nav></header>
 <main class="main"><div class="wrap" style="padding:8px 0 0;max-width:none"><div class="eyebrow">월간 리포트 · 2026년 12월 (진행 중)</div><h1>공공 AI Agent 월간 리포트</h1>
 <p class="lede">2026년 12월 1~27일 나라장터 AI 사업 공고(생성형·Agent + AI SW 확대) 동향, 대형 사업, 발주 기관, 수주 현황, 참여 업체 통계입니다. 유찰 뒤 재공고된 공고는 한 사업으로 묶어 최신 공고 1건으로 셉니다.</p>
 <div class="stats"><div class="stat"><div class="v">184건</div><div class="l">AI 사업 공고 (전월 201건)</div></div>
@@ -247,5 +247,19 @@
     var pre=hm&&btns.filter(function(b){return b.dataset.co===hm[1];})[0];
     if(pre){sel(pre.dataset.co);setTimeout(function(){pre.scrollIntoView({block:"center"});},50);} else if(btns.length) sel(btns[0].dataset.co);
   });
+})();
+</script><script>
+(function(){
+  var t=null;
+  function show(el,x,y){
+    if(!t){t=document.createElement("div");t.className="tip";t.setAttribute("role","status");document.body.appendChild(t);}
+    t.textContent=el.dataset.tip; t.hidden=false;
+    var w=t.offsetWidth,h=t.offsetHeight;
+    t.style.left=Math.max(8,Math.min(x+14,innerWidth-w-8))+"px"; t.style.top=(y+18+h>innerHeight?Math.max(8,y-h-12):y+18)+"px";
+  }
+  function hide(){if(t) t.hidden=true;}
+  document.addEventListener("pointermove",function(e){var el=e.target.closest&&e.target.closest("[data-tip]"); if(el) show(el,e.clientX,e.clientY); else hide();});
+  document.addEventListener("focusin",function(e){var el=e.target.closest("[data-tip]"); if(el&&el.matches(":focus-visible")){var r=el.getBoundingClientRect(); show(el,r.left+r.width/2,r.bottom-10);} else hide();});
+  document.addEventListener("scroll",hide,true);
 })();
 </script></body></html>
